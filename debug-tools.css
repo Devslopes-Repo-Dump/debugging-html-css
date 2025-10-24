@@ -1,0 +1,28 @@
+/* Debug Tools */
+.debug-mode * {
+  outline: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+/* Debug Info */
+body::after {
+  content: "Desktop View";
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  body::after {
+    content: "Tablet View";
+  }
+}
+
+@media (max-width: 480px) {
+  body::after {
+    content: "Mobile View";
+  }
+}
